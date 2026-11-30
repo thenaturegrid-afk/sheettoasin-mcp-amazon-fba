@@ -1,0 +1,14 @@
+{
+  "name": "@sheettoasin/mcp-amazon-fba",
+  "version": "0.1.0",
+  "description": "Reported-data wholesale quote verification and multipack checks for SheetToASIN",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "bin": { "sheettoasin-mcp": "dist/cli.js" },
+  "exports": { ".": { "types": "./dist/server.d.ts", "import": "./dist/server.js" }, "./contract": { "types": "./dist/contract.d.ts", "import": "./dist/contract.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc -p tsconfig.json && node -e \"require('node:fs').chmodSync('dist/cli.js',0o755)\"", "prepack": "npm run build" },
+  "dependencies": { "@modelcontextprotocol/server": "2.4.0", "zod": "^4.2.0" },
+  "devDependencies": { "@modelcontextprotocol/client": "2.4.0", "@types/node": "^22.10.0", "typescript": "~5.6.3" }
+}
