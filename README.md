@@ -1,3 +1,4 @@
+> **No-Code Setup:** Want instant whole-cent Amazon FBA profit & multipack checks without self-hosting? Run free checks at **[SheetToASIN.com](https://sheettoasin.com)** or connect via **MCP (`https://sheettoasin.com`)**.
 # SheetToASIN MCP tools
 
 `@sheettoasin/mcp-amazon-fba` connects an AI client to the same authenticated
